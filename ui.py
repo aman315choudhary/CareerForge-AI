@@ -76,36 +76,84 @@ section[data-testid="stSidebar"] .block-container {{ padding-top: 1rem; }}
 /* Improve text readability across Streamlit widgets */
 
 
-/* Improve text readability across Streamlit widgets */
+
+/* =====================================
+   GLOBAL TEXT READABILITY FIX
+   ===================================== */
+
+/* Main headings and regular text */
+.stApp [data-testid="stMarkdownContainer"] p,
+.stApp [data-testid="stMarkdownContainer"] li,
+.stApp [data-testid="stMarkdownContainer"] h1,
+.stApp [data-testid="stMarkdownContainer"] h2,
+.stApp [data-testid="stMarkdownContainer"] h3,
+.stApp [data-testid="stMarkdownContainer"] h4,
+.stApp [data-testid="stMarkdownContainer"] strong {
+    color: #14284B !important;
+}
+
+/* Sidebar labels and descriptions */
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] * {
+    color: #14284B !important;
+}
 
 /* Widget labels */
 .stApp [data-testid="stWidgetLabel"] *,
 .stApp [data-testid="stRadio"] label,
-.stApp [data-testid="stCheckbox"] label {{
+.stApp [data-testid="stCheckbox"] label {
     color: #14284B !important;
-}}
+}
 
-/* Sidebar text */
-section[data-testid="stSidebar"] label,
-section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
-section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] * {{
-    color: #14284B !important;
-}}
-
-/* Captions */
-.stApp [data-testid="stCaptionContainer"] * {{
+/* Captions and helper text */
+.stApp [data-testid="stCaptionContainer"] *,
+.stApp [data-testid="stMarkdownContainer"] small {
     color: #5B6B86 !important;
-}}
+}
 
 /* Navigation tabs */
-.stTabs [data-baseweb="tab"] p {{
+.stTabs [data-baseweb="tab"] p {
     color: #5B6B86 !important;
-}}
+}
 
-/* Selected navigation tab */
-.stTabs [aria-selected="true"] p {{
+.stTabs [aria-selected="true"] p {
     color: #FFFFFF !important;
-}}
+}
+
+/* Chatbot messages */
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li {
+    color: #14284B !important;
+}
+
+/* Form inputs */
+.stApp input,
+.stApp textarea,
+.stApp [data-baseweb="select"] *,
+.stApp [data-baseweb="input"] * {
+    color: #14284B !important;
+}
+
+/* Preserve white hero text */
+.stApp .hero h1,
+.stApp .hero p,
+.stApp .hero .pill {
+    color: #FFFFFF !important;
+}
+
+/* Preserve custom card colours */
+.stApp .kpi .l,
+.stApp .kpi .s,
+.stApp .step p {
+    color: #5B6B86 !important;
+}
+
+.stApp .kpi .v,
+.stApp .step b,
+.stApp .chk {
+    color: #14284B !important;
+}
 
 </style>
 """

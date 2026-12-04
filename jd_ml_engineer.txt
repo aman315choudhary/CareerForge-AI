@@ -1,0 +1,4 @@
+Machine Learning Engineer
+Join our platform team to take models from notebooks to production. You will train models, build REST APIs around them and monitor them in the cloud.
+Requirements: B.Tech in Computer Science or related field. Strong Python, Machine Learning and Deep Learning (PyTorch or TensorFlow). Must know Docker, Git and basic MLOps (MLflow, CI/CD). Good understanding of Data Structures & Algorithms and SQL. Experience deploying services on AWS or Azure.
+Preferred: NLP, System Design, Kubernetes. 0-2 years of experience.

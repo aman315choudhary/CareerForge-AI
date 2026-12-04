@@ -1,0 +1,4 @@
+Data Scientist (Entry Level)
+We are hiring fresh graduates for our analytics team. You will build and evaluate predictive models, run experiments and explain results to product managers.
+Requirements: B.Tech or equivalent degree in Computer Science, Statistics or a related field. Strong Python and SQL. Must have a solid grounding in Statistics and Machine Learning, with hands-on use of Pandas, NumPy and scikit-learn. Experience with feature engineering and Data Visualization (Matplotlib, Power BI or Tableau).
+Preferred: Deep Learning basics, exposure to Spark, AWS and Git workflows. Ability to present insights clearly. 0-1 years of experience.

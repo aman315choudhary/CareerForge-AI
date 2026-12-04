@@ -1,0 +1,4 @@
+Software Developer (Graduate Trainee)
+You will design, build and test web services for our product teams.
+Requirements: B.E./B.Tech in Computer Science. Strong Data Structures & Algorithms and OOP (Java, Python or C++). Must have experience building REST APIs and Web Development projects. Good knowledge of Databases and SQL, and Git. Understanding of Testing and System Design basics.
+Preferred: Docker, AWS, CI/CD. 0-1 years of experience.

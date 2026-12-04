@@ -1,0 +1,4265 @@
+[
+ {
+  "student_id": "S001",
+  "name": "Ananya Singh",
+  "target_career": "Data Scientist",
+  "semester": 5,
+  "cgpa": 7.58,
+  "skills": {
+   "Python": 3,
+   "SQL": 4,
+   "Statistics": 3,
+   "Machine Learning": 2,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 2,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 0,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 0,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 0,
+   "REST APIs": 2,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 2,
+   "Data Storytelling": 2,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Image Classifier with CNN",
+    "skills": [
+     "Deep Learning",
+     "Python",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Oracle SQL Associate"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 107,
+  "github_repos": 8,
+  "communication": 3.9,
+  "resume_text": "Ananya Singh\n\nEducation\n- B.Tech, CGPA 7.58\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Data Visualization, Excel, Pandas/NumPy, Git, Cloud, MLOps, System Design, REST APIs, Big Data (Spark), Feature Engineering, Data Storytelling, Testing\n\nProjects\n- Was part of A/B Testing Analysis using Statistics, Python, Pandas/NumPy\n- Helped in RAG Question-Answering Chatbot using NLP, Python, REST APIs\n- Implemented Image Classifier with CNN using Deep Learning, Python, Machine Learning\n\nCertifications\n- Oracle SQL Associate\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S002",
+  "name": "Tara Kulkarni",
+  "target_career": "Data Analyst",
+  "semester": 7,
+  "cgpa": 8.76,
+  "skills": {
+   "Python": 3,
+   "SQL": 5,
+   "Statistics": 4,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 4,
+   "Excel": 3,
+   "Power BI/Tableau": 4,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 0,
+   "Git": 1,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 1,
+   "Web Development": 0,
+   "REST APIs": 0,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 2,
+   "Data Storytelling": 5,
+   "OOP": 2,
+   "Databases": 3,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Azure Fundamentals",
+   "Microsoft Power BI (PL-300)",
+   "AWS Cloud Practitioner",
+   "Tableau Desktop Specialist"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 169,
+  "github_repos": 9,
+  "communication": 7.9,
+  "resume_text": "Tara Kulkarni\n\nEducation\n- B.Tech, CGPA 8.76\n\nSkills\n- Python, SQL, Statistics, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Big Data (Spark), Feature Engineering, Data Storytelling, OOP, Databases, Testing\n\nProjects\n- Deployed Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving accuracy by 8%\n- Deployed Customer Churn Predictor using Python, Pandas/NumPy, Machine Learning, improving accuracy by 18%\n- Designed Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization, improving accuracy by 8%\n\nExperience\n- Automated reporting for 4 teams, saving 16 hours per week\n\nCertifications\n- Azure Fundamentals\n- Microsoft Power BI (PL-300)\n- AWS Cloud Practitioner\n- Tableau Desktop Specialist\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S003",
+  "name": "Vihaan Joshi",
+  "target_career": "Data Scientist",
+  "semester": 4,
+  "cgpa": 8.79,
+  "skills": {
+   "Python": 3,
+   "SQL": 4,
+   "Statistics": 4,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 0,
+   "Data Visualization": 3,
+   "Excel": 2,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 0,
+   "MLOps": 2,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 3,
+   "Data Storytelling": 2,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist",
+   "Azure Fundamentals"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 190,
+  "github_repos": 14,
+  "communication": 8.0,
+  "resume_text": "Vihaan Joshi\n\nEducation\n- B.Tech, CGPA 8.79\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, Data Visualization, Excel, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, MLOps, Big Data (Spark), Feature Engineering, Data Storytelling\n\nProjects\n- Developed Time Series Forecasting using Statistics, Machine Learning, Python, improving results by 22%\n- Built Spark ETL Pipeline using Big Data (Spark), SQL, Python\n- Designed Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving results by 20%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- Tableau Desktop Specialist\n- Azure Fundamentals\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S004",
+  "name": "Meera Patel",
+  "target_career": "Data Scientist",
+  "semester": 5,
+  "cgpa": 6.97,
+  "skills": {
+   "Python": 4,
+   "SQL": 2,
+   "Statistics": 2,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 3,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 3,
+   "Docker": 3,
+   "MLOps": 3,
+   "System Design": 3,
+   "Web Development": 2,
+   "REST APIs": 3,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 2,
+   "Data Storytelling": 0,
+   "OOP": 2,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Microsoft Power BI (PL-300)",
+   "SAP Analytics Cloud"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 40,
+  "github_repos": 4,
+  "communication": 6.7,
+  "resume_text": "Meera Patel\n\nEducation\n- B.Tech, CGPA 6.97\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Power BI/Tableau, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, Web Development, REST APIs, Feature Engineering, OOP, Testing\n\nProjects\n- Was part of A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving results by 15%\n\nCertifications\n- Microsoft Power BI (PL-300)\n- SAP Analytics Cloud\n",
+  "history": [],
+  "meta": {
+   "archetype": "mismatched",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S005",
+  "name": "Dev Shah",
+  "target_career": "Data Analyst",
+  "semester": 6,
+  "cgpa": 8.04,
+  "skills": {
+   "Python": 1,
+   "SQL": 3,
+   "Statistics": 3,
+   "Machine Learning": 0,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 4,
+   "Excel": 3,
+   "Power BI/Tableau": 3,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 0,
+   "Git": 1,
+   "Cloud": 0,
+   "Docker": 1,
+   "MLOps": 2,
+   "System Design": 1,
+   "Web Development": 2,
+   "REST APIs": 0,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 2,
+   "OOP": 2,
+   "Databases": 2,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Full-Stack Task Manager",
+    "skills": [
+     "Web Development",
+     "REST APIs",
+     "Databases",
+     "Git",
+     "Testing",
+     "OOP"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 102,
+  "github_repos": 1,
+  "communication": 5.0,
+  "resume_text": "Dev Shah\n\nEducation\n- B.Tech, CGPA 8.04\n\nSkills\n- Excel, Databases, SQL, OOP, Web Development\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S006",
+  "name": "Ishaan Rao",
+  "target_career": "Software Developer",
+  "semester": 6,
+  "cgpa": 7.5,
+  "skills": {
+   "Python": 1,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 0,
+   "Deep Learning": 1,
+   "NLP": 0,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 4,
+   "Git": 3,
+   "Cloud": 3,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 2,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 0,
+   "OOP": 3,
+   "Databases": 2,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Full-Stack Task Manager",
+    "skills": [
+     "Web Development",
+     "REST APIs",
+     "Databases",
+     "Git",
+     "Testing",
+     "OOP"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "TensorFlow Developer",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 40,
+  "github_repos": 3,
+  "communication": 6.8,
+  "resume_text": "Ishaan Rao\n\nEducation\n- B.Tech, CGPA 7.5\n\nProjects\n- Helped in Scalable URL Shortener\n- Responsible for Full-Stack Task Manager\n- Responsible for Algorithm Visualizer\n\nExperience\n- Responsible for assisting the team\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S007",
+  "name": "Ishaan Mehta",
+  "target_career": "Software Developer",
+  "semester": 6,
+  "cgpa": 6.67,
+  "skills": {
+   "Python": 0,
+   "SQL": 1,
+   "Statistics": 0,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 0,
+   "Excel": 0,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 2,
+   "Git": 2,
+   "Cloud": 0,
+   "Docker": 0,
+   "MLOps": 1,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 0,
+   "OOP": 0,
+   "Databases": 2,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 13,
+  "github_repos": 3,
+  "communication": 3.8,
+  "resume_text": "Ishaan Mehta\n\nEducation\n- B.Tech, CGPA 6.67\n\nProjects\n- Worked on Scalable URL Shortener\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S008",
+  "name": "Ishaan Shah",
+  "target_career": "Software Developer",
+  "semester": 7,
+  "cgpa": 5.87,
+  "skills": {
+   "Python": 1,
+   "SQL": 1,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 2,
+   "Excel": 2,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 2,
+   "Git": 2,
+   "Cloud": 2,
+   "Docker": 0,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 32,
+  "github_repos": 0,
+  "communication": 2.7,
+  "resume_text": "Ishaan Shah\n\nEducation\n- B.Tech, CGPA 5.87\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S009",
+  "name": "Pooja Shah",
+  "target_career": "ML Engineer",
+  "semester": 7,
+  "cgpa": 7.59,
+  "skills": {
+   "Python": 5,
+   "SQL": 2,
+   "Statistics": 2,
+   "Machine Learning": 4,
+   "Deep Learning": 4,
+   "NLP": 3,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 4,
+   "Cloud": 3,
+   "Docker": 3,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 2,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 1,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "SQL Analytics on a Retail Database",
+    "skills": [
+     "SQL",
+     "Databases",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Model Deployment on Cloud",
+    "skills": [
+     "Cloud",
+     "Docker",
+     "REST APIs",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "SAP Analytics Cloud",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 130,
+  "github_repos": 13,
+  "communication": 7.0,
+  "resume_text": "Pooja Shah\n\nEducation\n- B.Tech, CGPA 7.59\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, Web Development, REST APIs, Feature Engineering, Testing\n\nProjects\n- Designed End-to-End ML Pipeline with MLOps using MLOps, Docker, Git\n- Responsible for SQL Analytics on a Retail Database using SQL, Databases, Excel\n- Built Model Deployment on Cloud using Cloud, Docker, REST APIs, improving results by 12%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- SAP Analytics Cloud\n- Meta Front-End Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S010",
+  "name": "Rohan Desai",
+  "target_career": "Data Analyst",
+  "semester": 5,
+  "cgpa": 7.22,
+  "skills": {
+   "Python": 2,
+   "SQL": 4,
+   "Statistics": 2,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 3,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 0,
+   "Git": 1,
+   "Cloud": 0,
+   "Docker": 2,
+   "MLOps": 0,
+   "System Design": 0,
+   "Web Development": 0,
+   "REST APIs": 1,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 3,
+   "OOP": 2,
+   "Databases": 2,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 229,
+  "github_repos": 5,
+  "communication": 6.3,
+  "resume_text": "Rohan Desai\n\nEducation\n- B.Tech, CGPA 7.22\n\nSkills\n- Python, SQL, Statistics, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Docker, Feature Engineering, Data Storytelling, OOP, Databases\n\nProjects\n- Was part of A/B Testing Analysis using Statistics, Python, Pandas/NumPy\n- Designed Spark ETL Pipeline using Big Data (Spark), SQL, Python\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S011",
+  "name": "Riya Bose",
+  "target_career": "Software Developer",
+  "semester": 5,
+  "cgpa": 7.88,
+  "skills": {
+   "Python": 3,
+   "SQL": 2,
+   "Statistics": 2,
+   "Machine Learning": 0,
+   "Deep Learning": 2,
+   "NLP": 0,
+   "Data Visualization": 0,
+   "Excel": 0,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 4,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 1,
+   "Web Development": 3,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 1,
+   "OOP": 3,
+   "Databases": 2,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Unit-Tested Library Management System",
+    "skills": [
+     "OOP",
+     "Testing",
+     "Databases",
+     "Git"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Google Data Analytics"
+  ],
+  "internship_months": 3,
+  "leetcode_solved": 55,
+  "github_repos": 0,
+  "communication": 7.4,
+  "resume_text": "Riya Bose\n\nEducation\n- B.Tech, CGPA 7.88\n\nSkills\n- Python, SQL, Statistics, Deep Learning, Data Structures & Algorithms, Git, Cloud, Web Development, REST APIs, Feature Engineering, OOP, Databases, Testing\n\nProjects\n- Deployed Scalable URL Shortener using System Design, REST APIs, Databases, improving accuracy by 26%\n- Built Unit-Tested Library Management System using OOP, Testing, Databases, improving accuracy by 29%\n\nExperience\n- Automated reporting for 7 teams, saving 6 hours per week\n\nCertifications\n- Google Data Analytics\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S012",
+  "name": "Pooja Patel",
+  "target_career": "Software Developer",
+  "semester": 6,
+  "cgpa": 8.63,
+  "skills": {
+   "Python": 2,
+   "SQL": 4,
+   "Statistics": 2,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 0,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 3,
+   "Git": 4,
+   "Cloud": 1,
+   "Docker": 2,
+   "MLOps": 1,
+   "System Design": 3,
+   "Web Development": 4,
+   "REST APIs": 3,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 5,
+   "Databases": 3,
+   "Testing": 3
+  },
+  "projects": [
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Unit-Tested Library Management System",
+    "skills": [
+     "OOP",
+     "Testing",
+     "Databases",
+     "Git"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "SQL Analytics on a Retail Database",
+    "skills": [
+     "SQL",
+     "Databases",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "TensorFlow Developer",
+   "Meta Front-End Developer",
+   "Coursera ML Specialization",
+   "Microsoft Power BI (PL-300)"
+  ],
+  "internship_months": 4,
+  "leetcode_solved": 196,
+  "github_repos": 11,
+  "communication": 7.0,
+  "resume_text": "Pooja Patel\n\nEducation\n- B.Tech, CGPA 8.63\n\nSkills\n- Python, SQL, Statistics, Data Structures & Algorithms, Git, Docker, System Design, Web Development, REST APIs, Big Data (Spark), OOP, Databases, Testing\n\nProjects\n- Built Time Series Forecasting using Statistics, Machine Learning, Python, improving accuracy by 16%\n- Designed Unit-Tested Library Management System using OOP, Testing, Databases, improving accuracy by 18%\n- Deployed End-to-End ML Pipeline with MLOps using MLOps, Docker, Git, improving accuracy by 16%\n- Built SQL Analytics on a Retail Database using SQL, Databases, Excel, improving accuracy by 17%\n\nExperience\n- Automated reporting for 7 teams, saving 20 hours per week\n\nCertifications\n- TensorFlow Developer\n- Meta Front-End Developer\n- Coursera ML Specialization\n- Microsoft Power BI (PL-300)\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S013",
+  "name": "Diya Nair",
+  "target_career": "Software Developer",
+  "semester": 5,
+  "cgpa": 7.86,
+  "skills": {
+   "Python": 2,
+   "SQL": 3,
+   "Statistics": 0,
+   "Machine Learning": 0,
+   "Deep Learning": 2,
+   "NLP": 1,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 3,
+   "REST APIs": 3,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 1,
+   "Data Storytelling": 0,
+   "OOP": 3,
+   "Databases": 3,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Full-Stack Task Manager",
+    "skills": [
+     "Web Development",
+     "REST APIs",
+     "Databases",
+     "Git",
+     "Testing",
+     "OOP"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Google Data Analytics",
+   "Oracle SQL Associate"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 190,
+  "github_repos": 3,
+  "communication": 5.8,
+  "resume_text": "Diya Nair\n\nEducation\n- B.Tech, CGPA 7.86\n\nSkills\n- Python, SQL, Deep Learning, Data Structures & Algorithms, Git, Cloud, System Design, Web Development, REST APIs, Big Data (Spark), OOP, Databases, Testing\n\nProjects\n- Developed Algorithm Visualizer using Data Structures & Algorithms, OOP, Web Development, improving accuracy by 13%\n- Developed Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization, improving accuracy by 10%\n- Deployed Full-Stack Task Manager using Web Development, REST APIs, Databases, improving accuracy by 20%\n\nCertifications\n- Google Data Analytics\n- Oracle SQL Associate\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S014",
+  "name": "Arjun Mehta",
+  "target_career": "ML Engineer",
+  "semester": 6,
+  "cgpa": 7.47,
+  "skills": {
+   "Python": 4,
+   "SQL": 4,
+   "Statistics": 1,
+   "Machine Learning": 4,
+   "Deep Learning": 3,
+   "NLP": 4,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 4,
+   "Git": 4,
+   "Cloud": 3,
+   "Docker": 4,
+   "MLOps": 3,
+   "System Design": 3,
+   "Web Development": 1,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Model Deployment on Cloud",
+    "skills": [
+     "Cloud",
+     "Docker",
+     "REST APIs",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "SAP Analytics Cloud",
+   "TensorFlow Developer",
+   "Meta Front-End Developer",
+   "Oracle SQL Associate"
+  ],
+  "internship_months": 3,
+  "leetcode_solved": 309,
+  "github_repos": 11,
+  "communication": 6.9,
+  "resume_text": "Arjun Mehta\n\nEducation\n- B.Tech, CGPA 7.47\n\nSkills\n- MLOps, Docker, Pandas/NumPy, Git, Power BI/Tableau, SQL, REST APIs\n\nProjects\n- Was part of Spark ETL Pipeline\n- Helped in Sentiment Analysis API\n- Helped in Customer Churn Predictor\n- Was part of Model Deployment on Cloud\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S015",
+  "name": "Arjun Patel",
+  "target_career": "ML Engineer",
+  "semester": 7,
+  "cgpa": 8.21,
+  "skills": {
+   "Python": 4,
+   "SQL": 3,
+   "Statistics": 2,
+   "Machine Learning": 5,
+   "Deep Learning": 4,
+   "NLP": 3,
+   "Data Visualization": 0,
+   "Excel": 0,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 4,
+   "Docker": 2,
+   "MLOps": 2,
+   "System Design": 3,
+   "Web Development": 1,
+   "REST APIs": 3,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 2,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Image Classifier with CNN",
+    "skills": [
+     "Deep Learning",
+     "Python",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Coursera ML Specialization",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 318,
+  "github_repos": 13,
+  "communication": 9.3,
+  "resume_text": "Arjun Patel\n\nEducation\n- B.Tech, CGPA 8.21\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, REST APIs, Data Storytelling\n\nProjects\n- Implemented RAG Question-Answering Chatbot using NLP, Python, REST APIs, improving accuracy by 13%\n- Built Scalable URL Shortener using System Design, REST APIs, Databases, improving accuracy by 29%\n- Built Spark ETL Pipeline using Big Data (Spark), SQL, Python, improving accuracy by 12%\n- Built Image Classifier with CNN using Deep Learning, Python, Machine Learning, improving accuracy by 19%\n\nExperience\n- Automated reporting for 6 teams, saving 15 hours per week\n\nCertifications\n- Coursera ML Specialization\n- Meta Front-End Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S016",
+  "name": "Nisha Patel",
+  "target_career": "ML Engineer",
+  "semester": 7,
+  "cgpa": 7.83,
+  "skills": {
+   "Python": 2,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 3,
+   "Data Visualization": 1,
+   "Excel": 2,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 2,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 1,
+   "Databases": 1,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Model Deployment on Cloud",
+    "skills": [
+     "Cloud",
+     "Docker",
+     "REST APIs",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Image Classifier with CNN",
+    "skills": [
+     "Deep Learning",
+     "Python",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [],
+  "internship_months": 3,
+  "leetcode_solved": 65,
+  "github_repos": 5,
+  "communication": 6.4,
+  "resume_text": "Nisha Patel\n\nEducation\n- B.Tech, CGPA 7.83\n\nSkills\n- Power BI/Tableau, Excel, Cloud, System Design, Python, NLP, Data Structures & Algorithms\n\nProjects\n- Responsible for End-to-End ML Pipeline with MLOps\n- Responsible for Model Deployment on Cloud\n- Was part of Image Classifier with CNN\n\nExperience\n- Responsible for assisting the team\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S017",
+  "name": "Riya Mehta",
+  "target_career": "Data Analyst",
+  "semester": 5,
+  "cgpa": 5.58,
+  "skills": {
+   "Python": 2,
+   "SQL": 3,
+   "Statistics": 1,
+   "Machine Learning": 0,
+   "Deep Learning": 1,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 2,
+   "Power BI/Tableau": 3,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 2,
+   "Git": 1,
+   "Cloud": 0,
+   "Docker": 0,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 2,
+   "OOP": 2,
+   "Databases": 1,
+   "Testing": 0
+  },
+  "projects": [],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 11,
+  "github_repos": 5,
+  "communication": 3.1,
+  "resume_text": "Riya Mehta\n\nEducation\n- B.Tech, CGPA 5.58\n\nSkills\n- Data Visualization, Data Structures & Algorithms, Excel, Python\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S018",
+  "name": "Aditya Kulkarni",
+  "target_career": "ML Engineer",
+  "semester": 7,
+  "cgpa": 9.0,
+  "skills": {
+   "Python": 4,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 4,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 1,
+   "Excel": 0,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 5,
+   "Cloud": 4,
+   "Docker": 1,
+   "MLOps": 4,
+   "System Design": 3,
+   "Web Development": 1,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Image Classifier with CNN",
+    "skills": [
+     "Deep Learning",
+     "Python",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "TensorFlow Developer",
+   "Meta Front-End Developer",
+   "Microsoft Power BI (PL-300)",
+   "Oracle SQL Associate"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 299,
+  "github_repos": 13,
+  "communication": 7.8,
+  "resume_text": "Aditya Kulkarni\n\nEducation\n- B.Tech, CGPA 9.0\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, MLOps, System Design, REST APIs, Testing\n\nProjects\n- Designed A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving accuracy by 22%\n- Engineered Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving accuracy by 17%\n- Implemented Image Classifier with CNN using Deep Learning, Python, Machine Learning, improving accuracy by 26%\n- Built End-to-End ML Pipeline with MLOps using MLOps, Docker, Git, improving accuracy by 19%\n\nExperience\n- Automated reporting for 11 teams, saving 7 hours per week\n\nCertifications\n- TensorFlow Developer\n- Meta Front-End Developer\n- Microsoft Power BI (PL-300)\n- Oracle SQL Associate\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S019",
+  "name": "Neil Mehta",
+  "target_career": "Data Scientist",
+  "semester": 6,
+  "cgpa": 7.51,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 3,
+   "Machine Learning": 3,
+   "Deep Learning": 2,
+   "NLP": 2,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 0,
+   "System Design": 1,
+   "Web Development": 2,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Oracle SQL Associate",
+   "Azure Fundamentals"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 72,
+  "github_repos": 0,
+  "communication": 4.3,
+  "resume_text": "Neil Mehta\n\nEducation\n- B.Tech, CGPA 7.51\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, Web Development\n\nProjects\n- Implemented Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving accuracy by 23%\n- Developed Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving accuracy by 15%\n\nExperience\n- Automated reporting for 5 teams, saving 9 hours per week\n\nCertifications\n- Oracle SQL Associate\n- Azure Fundamentals\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S020",
+  "name": "Diya Verma",
+  "target_career": "Data Scientist",
+  "semester": 7,
+  "cgpa": 7.38,
+  "skills": {
+   "Python": 2,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 0,
+   "Data Visualization": 0,
+   "Excel": 0,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 1,
+   "Git": 1,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 1,
+   "Web Development": 2,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 2,
+   "Data Storytelling": 1,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Image Classifier with CNN",
+    "skills": [
+     "Deep Learning",
+     "Python",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 10,
+  "github_repos": 7,
+  "communication": 5.3,
+  "resume_text": "Diya Verma\n\nEducation\n- B.Tech, CGPA 7.38\n\nSkills\n- Python, SQL, Power BI/Tableau, Web Development, Feature Engineering\n\nProjects\n- Engineered Image Classifier with CNN using Deep Learning, Python, Machine Learning\n\nCertifications\n- Tableau Desktop Specialist\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S021",
+  "name": "Pooja Singh",
+  "target_career": "ML Engineer",
+  "semester": 4,
+  "cgpa": 8.22,
+  "skills": {
+   "Python": 4,
+   "SQL": 1,
+   "Statistics": 1,
+   "Machine Learning": 4,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 1,
+   "Excel": 2,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 1,
+   "Docker": 3,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 2,
+   "REST APIs": 2,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 0,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Model Deployment on Cloud",
+    "skills": [
+     "Cloud",
+     "Docker",
+     "REST APIs",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Google Data Analytics",
+   "Oracle SQL Associate"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 103,
+  "github_repos": 1,
+  "communication": 5.8,
+  "resume_text": "Pooja Singh\n\nEducation\n- B.Tech, CGPA 8.22\n\nSkills\n- Python, Machine Learning, Deep Learning, NLP, Excel, Pandas/NumPy, Data Structures & Algorithms, Git, Docker, System Design, Web Development, REST APIs\n\nProjects\n- Implemented Customer Churn Predictor using Python, Pandas/NumPy, Machine Learning\n- Developed Model Deployment on Cloud using Cloud, Docker, REST APIs\n- Responsible for RAG Question-Answering Chatbot using NLP, Python, REST APIs, improving results by 11%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- Google Data Analytics\n- Oracle SQL Associate\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S022",
+  "name": "Nisha Singh",
+  "target_career": "Data Scientist",
+  "semester": 6,
+  "cgpa": 7.7,
+  "skills": {
+   "Python": 3,
+   "SQL": 5,
+   "Statistics": 4,
+   "Machine Learning": 4,
+   "Deep Learning": 3,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 0,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 1,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 1,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 3,
+   "Data Storytelling": 3,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Azure Fundamentals",
+   "AWS Cloud Practitioner",
+   "Coursera ML Specialization",
+   "Tableau Desktop Specialist"
+  ],
+  "internship_months": 3,
+  "leetcode_solved": 292,
+  "github_repos": 14,
+  "communication": 7.3,
+  "resume_text": "Nisha Singh\n\nEducation\n- B.Tech, CGPA 7.7\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, Data Visualization, Pandas/NumPy, Git, Cloud, Big Data (Spark), Feature Engineering, Data Storytelling\n\nProjects\n- Engineered RAG Question-Answering Chatbot using NLP, Python, REST APIs, improving results by 7%\n- Was part of Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving results by 16%\n- Worked on Customer Churn Predictor using Python, Pandas/NumPy, Machine Learning, improving results by 13%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- Azure Fundamentals\n- AWS Cloud Practitioner\n- Coursera ML Specialization\n- Tableau Desktop Specialist\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S023",
+  "name": "Riya Rao",
+  "target_career": "Software Developer",
+  "semester": 3,
+  "cgpa": 7.73,
+  "skills": {
+   "Python": 1,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 0,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 3,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 0,
+   "System Design": 2,
+   "Web Development": 3,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 2,
+   "OOP": 3,
+   "Databases": 3,
+   "Testing": 3
+  },
+  "projects": [
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [],
+  "internship_months": 3,
+  "leetcode_solved": 174,
+  "github_repos": 3,
+  "communication": 4.1,
+  "resume_text": "Riya Rao\n\nEducation\n- B.Tech, CGPA 7.73\n\nSkills\n- SQL, Data Visualization, Data Structures & Algorithms, Git, Cloud, Docker, System Design, Web Development, REST APIs, Data Storytelling, OOP, Databases, Testing\n\nProjects\n- Designed Algorithm Visualizer using Data Structures & Algorithms, OOP, Web Development, improving results by 21%\n- Deployed Time Series Forecasting using Statistics, Machine Learning, Python\n\nExperience\n- Developed internal tools and reports during internship\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S024",
+  "name": "Pooja Mehta",
+  "target_career": "Data Analyst",
+  "semester": 5,
+  "cgpa": 7.97,
+  "skills": {
+   "Python": 2,
+   "SQL": 3,
+   "Statistics": 2,
+   "Machine Learning": 2,
+   "Deep Learning": 0,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 3,
+   "Power BI/Tableau": 3,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 0,
+   "Git": 2,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 2,
+   "System Design": 0,
+   "Web Development": 0,
+   "REST APIs": 0,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 2,
+   "Data Storytelling": 4,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [],
+  "internship_months": 2,
+  "leetcode_solved": 123,
+  "github_repos": 2,
+  "communication": 7.2,
+  "resume_text": "Pooja Mehta\n\nEducation\n- B.Tech, CGPA 7.97\n\nSkills\n- Python, SQL, Statistics, Machine Learning, NLP, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Git, Cloud, MLOps, Feature Engineering, Data Storytelling\n\nProjects\n- Built A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving accuracy by 17%\n\nExperience\n- Automated reporting for 9 teams, saving 18 hours per week\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S025",
+  "name": "Arjun Desai",
+  "target_career": "ML Engineer",
+  "semester": 5,
+  "cgpa": 6.36,
+  "skills": {
+   "Python": 3,
+   "SQL": 4,
+   "Statistics": 3,
+   "Machine Learning": 0,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 4,
+   "Power BI/Tableau": 4,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 0,
+   "Git": 2,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 0,
+   "REST APIs": 0,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 1,
+   "Data Storytelling": 5,
+   "OOP": 0,
+   "Databases": 4,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Microsoft Power BI (PL-300)",
+   "Azure Fundamentals"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 115,
+  "github_repos": 1,
+  "communication": 2.9,
+  "resume_text": "Arjun Desai\n\nEducation\n- B.Tech, CGPA 6.36\n\nSkills\n- Python, SQL, Statistics, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Git, Big Data (Spark), Data Storytelling, Databases\n\nProjects\n- Engineered RAG Question-Answering Chatbot using NLP, Python, REST APIs\n\nCertifications\n- Microsoft Power BI (PL-300)\n- Azure Fundamentals\n",
+  "history": [],
+  "meta": {
+   "archetype": "mismatched",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S026",
+  "name": "Arjun Joshi",
+  "target_career": "Data Scientist",
+  "semester": 5,
+  "cgpa": 7.39,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 3,
+   "Machine Learning": 3,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 2,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 1,
+   "Docker": 0,
+   "MLOps": 2,
+   "System Design": 1,
+   "Web Development": 0,
+   "REST APIs": 2,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 3,
+   "Data Storytelling": 1,
+   "OOP": 0,
+   "Databases": 0,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Unit-Tested Library Management System",
+    "skills": [
+     "OOP",
+     "Testing",
+     "Databases",
+     "Git"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "TensorFlow Developer"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 106,
+  "github_repos": 6,
+  "communication": 5.1,
+  "resume_text": "Arjun Joshi\n\nEducation\n- B.Tech, CGPA 7.39\n\nSkills\n- MLOps, REST APIs, Git, Pandas/NumPy, Feature Engineering, Excel, Statistics\n\nProjects\n- Worked on Time Series Forecasting\n- Helped in RAG Question-Answering Chatbot\n- Was part of Unit-Tested Library Management System\n\nExperience\n- Responsible for assisting the team\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S027",
+  "name": "Meera Singh",
+  "target_career": "Data Analyst",
+  "semester": 4,
+  "cgpa": 8.39,
+  "skills": {
+   "Python": 2,
+   "SQL": 4,
+   "Statistics": 3,
+   "Machine Learning": 0,
+   "Deep Learning": 2,
+   "NLP": 2,
+   "Data Visualization": 3,
+   "Excel": 4,
+   "Power BI/Tableau": 4,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 0,
+   "Git": 0,
+   "Cloud": 0,
+   "Docker": 0,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 1,
+   "REST APIs": 0,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 4,
+   "OOP": 0,
+   "Databases": 2,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Microsoft Power BI (PL-300)",
+   "TensorFlow Developer",
+   "SAP Analytics Cloud",
+   "AWS Cloud Practitioner"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 215,
+  "github_repos": 11,
+  "communication": 8.3,
+  "resume_text": "Meera Singh\n\nEducation\n- B.Tech, CGPA 8.39\n\nSkills\n- Python, SQL, Statistics, Deep Learning, NLP, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Data Storytelling, Databases\n\nProjects\n- Engineered Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization\n- Was part of Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics\n- Designed End-to-End ML Pipeline with MLOps using MLOps, Docker, Git, improving results by 25%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- Microsoft Power BI (PL-300)\n- TensorFlow Developer\n- SAP Analytics Cloud\n- AWS Cloud Practitioner\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S028",
+  "name": "Yash Rao",
+  "target_career": "Data Analyst",
+  "semester": 5,
+  "cgpa": 6.39,
+  "skills": {
+   "Python": 0,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 0,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 2,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 1,
+   "Git": 0,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 2,
+   "REST APIs": 2,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 0,
+   "Databases": 2,
+   "Testing": 0
+  },
+  "projects": [],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 5,
+  "github_repos": 0,
+  "communication": 4.6,
+  "resume_text": "Yash Rao\n\nEducation\n- B.Tech, CGPA 6.39\n\nSkills\n- SQL, Data Visualization, Excel, Web Development, REST APIs, Databases\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S029",
+  "name": "Riya Rao",
+  "target_career": "ML Engineer",
+  "semester": 6,
+  "cgpa": 7.89,
+  "skills": {
+   "Python": 3,
+   "SQL": 4,
+   "Statistics": 2,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 3,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 2,
+   "Data Storytelling": 1,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Microsoft Power BI (PL-300)"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 0,
+  "github_repos": 3,
+  "communication": 6.0,
+  "resume_text": "Riya Rao\n\nEducation\n- B.Tech, CGPA 7.89\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Data Visualization, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, MLOps, System Design, REST APIs, Feature Engineering\n\nProjects\n- Developed Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving results by 18%\n- Was part of RAG Question-Answering Chatbot using NLP, Python, REST APIs\n- Built Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving results by 7%\n\nCertifications\n- Microsoft Power BI (PL-300)\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S030",
+  "name": "Dev Kulkarni",
+  "target_career": "Data Scientist",
+  "semester": 7,
+  "cgpa": 8.4,
+  "skills": {
+   "Python": 4,
+   "SQL": 5,
+   "Statistics": 3,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 4,
+   "Excel": 0,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 1,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 0,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 3,
+   "Data Storytelling": 2,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Coursera ML Specialization",
+   "Google Data Analytics",
+   "SAP Analytics Cloud"
+  ],
+  "internship_months": 4,
+  "leetcode_solved": 172,
+  "github_repos": 13,
+  "communication": 8.9,
+  "resume_text": "Dev Kulkarni\n\nEducation\n- B.Tech, CGPA 8.4\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Data Visualization, Pandas/NumPy, Git, Cloud, MLOps, System Design, Feature Engineering, Data Storytelling\n\nProjects\n- Engineered Spark ETL Pipeline using Big Data (Spark), SQL, Python, improving accuracy by 29%\n- Deployed Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving accuracy by 14%\n- Designed Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization, improving accuracy by 14%\n- Implemented Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving accuracy by 17%\n\nExperience\n- Automated reporting for 3 teams, saving 11 hours per week\n\nCertifications\n- Coursera ML Specialization\n- Google Data Analytics\n- SAP Analytics Cloud\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S031",
+  "name": "Sneha Kulkarni",
+  "target_career": "Software Developer",
+  "semester": 7,
+  "cgpa": 7.71,
+  "skills": {
+   "Python": 5,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 2,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 4,
+   "Cloud": 3,
+   "Docker": 3,
+   "MLOps": 2,
+   "System Design": 3,
+   "Web Development": 1,
+   "REST APIs": 3,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Google Data Analytics"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 156,
+  "github_repos": 4,
+  "communication": 5.9,
+  "resume_text": "Sneha Kulkarni\n\nEducation\n- B.Tech, CGPA 7.71\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, REST APIs\n\nProjects\n- Worked on Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization, improving results by 21%\n\nCertifications\n- Google Data Analytics\n",
+  "history": [],
+  "meta": {
+   "archetype": "mismatched",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S032",
+  "name": "Aditya Iyer",
+  "target_career": "Software Developer",
+  "semester": 7,
+  "cgpa": 7.39,
+  "skills": {
+   "Python": 2,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 2,
+   "Deep Learning": 0,
+   "NLP": 0,
+   "Data Visualization": 0,
+   "Excel": 2,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 3,
+   "Docker": 3,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 3,
+   "REST APIs": 3,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "SQL Analytics on a Retail Database",
+    "skills": [
+     "SQL",
+     "Databases",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 130,
+  "github_repos": 4,
+  "communication": 7.5,
+  "resume_text": "Aditya Iyer\n\nEducation\n- B.Tech, CGPA 7.39\n\nSkills\n- Python, SQL, Machine Learning, Excel, Power BI/Tableau, Data Structures & Algorithms, Git, Cloud, Docker, Web Development, REST APIs, OOP\n\nProjects\n- Implemented SQL Analytics on a Retail Database using SQL, Databases, Excel\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S033",
+  "name": "Aditya Rao",
+  "target_career": "Data Analyst",
+  "semester": 4,
+  "cgpa": 8.96,
+  "skills": {
+   "Python": 4,
+   "SQL": 5,
+   "Statistics": 3,
+   "Machine Learning": 0,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 4,
+   "Excel": 3,
+   "Power BI/Tableau": 4,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 1,
+   "Git": 0,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 3,
+   "OOP": 2,
+   "Databases": 2,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist",
+   "AWS Cloud Practitioner",
+   "Coursera ML Specialization"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 228,
+  "github_repos": 13,
+  "communication": 6.8,
+  "resume_text": "Aditya Rao\n\nEducation\n- B.Tech, CGPA 8.96\n\nSkills\n- Python, SQL, Statistics, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, REST APIs, Data Storytelling, OOP, Databases\n\nProjects\n- Developed Spark ETL Pipeline using Big Data (Spark), SQL, Python, improving accuracy by 10%\n- Developed Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization, improving accuracy by 21%\n- Implemented A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving accuracy by 21%\n\nExperience\n- Automated reporting for 7 teams, saving 20 hours per week\n\nCertifications\n- Tableau Desktop Specialist\n- AWS Cloud Practitioner\n- Coursera ML Specialization\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S034",
+  "name": "Sneha Joshi",
+  "target_career": "ML Engineer",
+  "semester": 7,
+  "cgpa": 7.29,
+  "skills": {
+   "Python": 3,
+   "SQL": 1,
+   "Statistics": 2,
+   "Machine Learning": 4,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 0,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner",
+   "TensorFlow Developer"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 74,
+  "github_repos": 3,
+  "communication": 5.7,
+  "resume_text": "Sneha Joshi\n\nEducation\n- B.Tech, CGPA 7.29\n\nSkills\n- Python, Statistics, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, System Design, OOP\n\nProjects\n- Helped in Spark ETL Pipeline using Big Data (Spark), SQL, Python, improving results by 16%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- AWS Cloud Practitioner\n- TensorFlow Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S035",
+  "name": "Ananya Bose",
+  "target_career": "Data Scientist",
+  "semester": 4,
+  "cgpa": 6.02,
+  "skills": {
+   "Python": 1,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 3,
+   "NLP": 0,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 0,
+   "Git": 2,
+   "Cloud": 0,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 2,
+   "Web Development": 2,
+   "REST APIs": 2,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 1,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 36,
+  "github_repos": 1,
+  "communication": 3.9,
+  "resume_text": "Ananya Bose\n\nEducation\n- B.Tech, CGPA 6.02\n\nSkills\n- SQL, Deep Learning, Pandas/NumPy, Git, System Design, Web Development, REST APIs, Big Data (Spark)\n\nProjects\n- Responsible for Time Series Forecasting using Statistics, Machine Learning, Python, improving results by 17%\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S036",
+  "name": "Sneha Shah",
+  "target_career": "ML Engineer",
+  "semester": 5,
+  "cgpa": 7.47,
+  "skills": {
+   "Python": 3,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 2,
+   "Deep Learning": 2,
+   "NLP": 2,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 1,
+   "Git": 3,
+   "Cloud": 1,
+   "Docker": 3,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 2,
+   "OOP": 1,
+   "Databases": 2,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 125,
+  "github_repos": 1,
+  "communication": 5.5,
+  "resume_text": "Sneha Shah\n\nEducation\n- B.Tech, CGPA 7.47\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Git, Docker, System Design, REST APIs, Data Storytelling, Databases\n\nProjects\n- Helped in RAG Question-Answering Chatbot using NLP, Python, REST APIs\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S037",
+  "name": "Ananya Singh",
+  "target_career": "Software Developer",
+  "semester": 5,
+  "cgpa": 6.77,
+  "skills": {
+   "Python": 1,
+   "SQL": 0,
+   "Statistics": 2,
+   "Machine Learning": 0,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 2,
+   "Git": 2,
+   "Cloud": 0,
+   "Docker": 3,
+   "MLOps": 1,
+   "System Design": 0,
+   "Web Development": 2,
+   "REST APIs": 2,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 1,
+   "Testing": 0
+  },
+  "projects": [],
+  "certifications": [
+   "Microsoft Power BI (PL-300)"
+  ],
+  "internship_months": 1,
+  "leetcode_solved": 0,
+  "github_repos": 0,
+  "communication": 5.4,
+  "resume_text": "Ananya Singh\n\nEducation\n- B.Tech, CGPA 6.77\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S038",
+  "name": "Saanvi Verma",
+  "target_career": "ML Engineer",
+  "semester": 3,
+  "cgpa": 8.24,
+  "skills": {
+   "Python": 5,
+   "SQL": 3,
+   "Statistics": 1,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 3,
+   "Data Visualization": 0,
+   "Excel": 2,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 5,
+   "Cloud": 3,
+   "Docker": 4,
+   "MLOps": 3,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 0,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Model Deployment on Cloud",
+    "skills": [
+     "Cloud",
+     "Docker",
+     "REST APIs",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist",
+   "SAP Analytics Cloud"
+  ],
+  "internship_months": 4,
+  "leetcode_solved": 365,
+  "github_repos": 8,
+  "communication": 8.3,
+  "resume_text": "Saanvi Verma\n\nEducation\n- B.Tech, CGPA 8.24\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Excel, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, REST APIs, OOP\n\nProjects\n- Designed Model Deployment on Cloud using Cloud, Docker, REST APIs\n- Responsible for Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving results by 15%\n- Developed Customer Churn Predictor using Python, Pandas/NumPy, Machine Learning\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- Tableau Desktop Specialist\n- SAP Analytics Cloud\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S039",
+  "name": "Aarav Nair",
+  "target_career": "Data Scientist",
+  "semester": 4,
+  "cgpa": 7.83,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 4,
+   "Machine Learning": 4,
+   "Deep Learning": 4,
+   "NLP": 1,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 0,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 2,
+   "System Design": 0,
+   "Web Development": 2,
+   "REST APIs": 0,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 2,
+   "Data Storytelling": 3,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Image Classifier with CNN",
+    "skills": [
+     "Deep Learning",
+     "Python",
+     "Machine Learning"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner",
+   "Google Data Analytics",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 3,
+  "leetcode_solved": 214,
+  "github_repos": 8,
+  "communication": 8.7,
+  "resume_text": "Aarav Nair\n\nEducation\n- B.Tech, CGPA 7.83\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, Data Visualization, Pandas/NumPy, Git, Cloud, Docker, MLOps, Web Development, Big Data (Spark), Feature Engineering, Data Storytelling, Testing\n\nProjects\n- Engineered Spark ETL Pipeline using Big Data (Spark), SQL, Python, improving accuracy by 30%\n- Deployed Algorithm Visualizer using Data Structures & Algorithms, OOP, Web Development, improving accuracy by 21%\n- Designed Image Classifier with CNN using Deep Learning, Python, Machine Learning, improving accuracy by 30%\n\nExperience\n- Automated reporting for 9 teams, saving 7 hours per week\n\nCertifications\n- AWS Cloud Practitioner\n- Google Data Analytics\n- Meta Front-End Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S040",
+  "name": "Diya Joshi",
+  "target_career": "Data Scientist",
+  "semester": 5,
+  "cgpa": 9.84,
+  "skills": {
+   "Python": 3,
+   "SQL": 4,
+   "Statistics": 3,
+   "Machine Learning": 5,
+   "Deep Learning": 3,
+   "NLP": 1,
+   "Data Visualization": 2,
+   "Excel": 0,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 5,
+   "Data Structures & Algorithms": 0,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 0,
+   "MLOps": 1,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 3,
+   "Data Storytelling": 4,
+   "OOP": 0,
+   "Databases": 0,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "SQL Analytics on a Retail Database",
+    "skills": [
+     "SQL",
+     "Databases",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Google Data Analytics",
+   "Coursera ML Specialization"
+  ],
+  "internship_months": 3,
+  "leetcode_solved": 325,
+  "github_repos": 16,
+  "communication": 8.7,
+  "resume_text": "Diya Joshi\n\nEducation\n- B.Tech, CGPA 9.84\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, Data Visualization, Pandas/NumPy, Git, Cloud, REST APIs, Feature Engineering, Data Storytelling\n\nProjects\n- Deployed A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving accuracy by 30%\n- Engineered SQL Analytics on a Retail Database using SQL, Databases, Excel, improving accuracy by 28%\n- Designed RAG Question-Answering Chatbot using NLP, Python, REST APIs, improving accuracy by 15%\n\nExperience\n- Automated reporting for 8 teams, saving 12 hours per week\n\nCertifications\n- Google Data Analytics\n- Coursera ML Specialization\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S041",
+  "name": "Vihaan Mehta",
+  "target_career": "Data Analyst",
+  "semester": 3,
+  "cgpa": 6.29,
+  "skills": {
+   "Python": 1,
+   "SQL": 2,
+   "Statistics": 2,
+   "Machine Learning": 0,
+   "Deep Learning": 2,
+   "NLP": 0,
+   "Data Visualization": 4,
+   "Excel": 0,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 1,
+   "Git": 0,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 0,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 0,
+   "OOP": 0,
+   "Databases": 0,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Azure Fundamentals"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 29,
+  "github_repos": 0,
+  "communication": 5.8,
+  "resume_text": "Vihaan Mehta\n\nEducation\n- B.Tech, CGPA 6.29\n\nProjects\n- Was part of Spark ETL Pipeline\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S042",
+  "name": "Saanvi Patel",
+  "target_career": "Software Developer",
+  "semester": 4,
+  "cgpa": 7.48,
+  "skills": {
+   "Python": 2,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 1,
+   "NLP": 1,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 1,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 3,
+   "MLOps": 2,
+   "System Design": 3,
+   "Web Development": 3,
+   "REST APIs": 3,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 3,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [],
+  "internship_months": 3,
+  "leetcode_solved": 113,
+  "github_repos": 5,
+  "communication": 6.3,
+  "resume_text": "Saanvi Patel\n\nEducation\n- B.Tech, CGPA 7.48\n\nSkills\n- Python, SQL, Git, Cloud, Docker, MLOps, System Design, Web Development, REST APIs, OOP, Databases\n\nProjects\n- Was part of Scalable URL Shortener using System Design, REST APIs, Databases\n- Developed End-to-End ML Pipeline with MLOps using MLOps, Docker, Git, improving results by 7%\n\nExperience\n- Developed internal tools and reports during internship\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S043",
+  "name": "Pooja Bose",
+  "target_career": "Data Analyst",
+  "semester": 3,
+  "cgpa": 9.15,
+  "skills": {
+   "Python": 3,
+   "SQL": 5,
+   "Statistics": 2,
+   "Machine Learning": 0,
+   "Deep Learning": 0,
+   "NLP": 2,
+   "Data Visualization": 4,
+   "Excel": 4,
+   "Power BI/Tableau": 4,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 1,
+   "Git": 1,
+   "Cloud": 0,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 1,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 4,
+   "OOP": 2,
+   "Databases": 3,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner",
+   "Coursera ML Specialization",
+   "Microsoft Power BI (PL-300)",
+   "Azure Fundamentals"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 185,
+  "github_repos": 21,
+  "communication": 8.6,
+  "resume_text": "Pooja Bose\n\nEducation\n- B.Tech, CGPA 9.15\n\nSkills\n- Python, SQL, Statistics, NLP, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Data Storytelling, OOP, Databases, Testing\n\nProjects\n- Worked on RAG Question-Answering Chatbot using NLP, Python, REST APIs, improving results by 10%\n- Implemented A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving results by 15%\n- Engineered Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics\n- Built Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- AWS Cloud Practitioner\n- Coursera ML Specialization\n- Microsoft Power BI (PL-300)\n- Azure Fundamentals\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S044",
+  "name": "Nisha Singh",
+  "target_career": "Software Developer",
+  "semester": 4,
+  "cgpa": 6.25,
+  "skills": {
+   "Python": 4,
+   "SQL": 4,
+   "Statistics": 3,
+   "Machine Learning": 3,
+   "Deep Learning": 2,
+   "NLP": 0,
+   "Data Visualization": 2,
+   "Excel": 0,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 2,
+   "Git": 2,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 2,
+   "REST APIs": 0,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 3,
+   "Data Storytelling": 2,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "SQL Analytics on a Retail Database",
+    "skills": [
+     "SQL",
+     "Databases",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner",
+   "Coursera ML Specialization"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 175,
+  "github_repos": 0,
+  "communication": 5.9,
+  "resume_text": "Nisha Singh\n\nEducation\n- B.Tech, CGPA 6.25\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, Data Visualization, Power BI/Tableau, Pandas/NumPy, Data Structures & Algorithms, Git, System Design, Web Development, Feature Engineering, Data Storytelling\n\nProjects\n- Engineered SQL Analytics on a Retail Database using SQL, Databases, Excel\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- AWS Cloud Practitioner\n- Coursera ML Specialization\n",
+  "history": [],
+  "meta": {
+   "archetype": "mismatched",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S045",
+  "name": "Ananya Kulkarni",
+  "target_career": "Data Scientist",
+  "semester": 5,
+  "cgpa": 8.42,
+  "skills": {
+   "Python": 4,
+   "SQL": 4,
+   "Statistics": 4,
+   "Machine Learning": 4,
+   "Deep Learning": 4,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 1,
+   "Git": 3,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 1,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 3,
+   "Feature Engineering": 4,
+   "Data Storytelling": 4,
+   "OOP": 0,
+   "Databases": 0,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner",
+   "Google Data Analytics",
+   "Coursera ML Specialization"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 168,
+  "github_repos": 10,
+  "communication": 8.3,
+  "resume_text": "Ananya Kulkarni\n\nEducation\n- B.Tech, CGPA 8.42\n\nSkills\n- Git, Data Storytelling, REST APIs, Deep Learning, SQL, Cloud, Pandas/NumPy\n\nExperience\n- Responsible for assisting the team\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S046",
+  "name": "Meera Verma",
+  "target_career": "Data Analyst",
+  "semester": 4,
+  "cgpa": 9.9,
+  "skills": {
+   "Python": 3,
+   "SQL": 5,
+   "Statistics": 3,
+   "Machine Learning": 0,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 3,
+   "Excel": 2,
+   "Power BI/Tableau": 4,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 2,
+   "Git": 0,
+   "Cloud": 1,
+   "Docker": 2,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 4,
+   "OOP": 0,
+   "Databases": 2,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Meta Front-End Developer",
+   "Microsoft Power BI (PL-300)",
+   "Tableau Desktop Specialist"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 229,
+  "github_repos": 10,
+  "communication": 8.2,
+  "resume_text": "Meera Verma\n\nEducation\n- B.Tech, CGPA 9.9\n\nSkills\n- Python, SQL, Statistics, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Data Structures & Algorithms, Docker, System Design, REST APIs, Data Storytelling, Databases\n\nProjects\n- Built Time Series Forecasting using Statistics, Machine Learning, Python, improving accuracy by 26%\n- Built Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving accuracy by 17%\n\nExperience\n- Automated reporting for 11 teams, saving 16 hours per week\n\nCertifications\n- Meta Front-End Developer\n- Microsoft Power BI (PL-300)\n- Tableau Desktop Specialist\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S047",
+  "name": "Ishaan Nair",
+  "target_career": "Software Developer",
+  "semester": 5,
+  "cgpa": 6.59,
+  "skills": {
+   "Python": 4,
+   "SQL": 3,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 0,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 1,
+   "Docker": 3,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 3,
+   "REST APIs": 4,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 4,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Unit-Tested Library Management System",
+    "skills": [
+     "OOP",
+     "Testing",
+     "Databases",
+     "Git"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 129,
+  "github_repos": 9,
+  "communication": 6.5,
+  "resume_text": "Ishaan Nair\n\nEducation\n- B.Tech, CGPA 6.59\n\nSkills\n- Python, SQL, NLP, Data Visualization, Data Structures & Algorithms, Git, Docker, System Design, Web Development, REST APIs, OOP, Testing\n\nProjects\n- Built Unit-Tested Library Management System using OOP, Testing, Databases, improving results by 20%\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S048",
+  "name": "Aarav Kulkarni",
+  "target_career": "Software Developer",
+  "semester": 6,
+  "cgpa": 7.72,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 3,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 0,
+   "System Design": 2,
+   "Web Development": 3,
+   "REST APIs": 5,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 0,
+   "OOP": 3,
+   "Databases": 3,
+   "Testing": 3
+  },
+  "projects": [
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Unit-Tested Library Management System",
+    "skills": [
+     "OOP",
+     "Testing",
+     "Databases",
+     "Git"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Oracle SQL Associate",
+   "Azure Fundamentals"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 274,
+  "github_repos": 13,
+  "communication": 8.6,
+  "resume_text": "Aarav Kulkarni\n\nEducation\n- B.Tech, CGPA 7.72\n\nExperience\n- Responsible for assisting the team\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S049",
+  "name": "Riya Joshi",
+  "target_career": "ML Engineer",
+  "semester": 6,
+  "cgpa": 9.86,
+  "skills": {
+   "Python": 5,
+   "SQL": 3,
+   "Statistics": 1,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 3,
+   "Data Visualization": 0,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 3,
+   "Cloud": 4,
+   "Docker": 3,
+   "MLOps": 4,
+   "System Design": 3,
+   "Web Development": 1,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 0,
+   "OOP": 1,
+   "Databases": 0,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Time Series Forecasting",
+    "skills": [
+     "Statistics",
+     "Machine Learning",
+     "Python",
+     "Data Visualization",
+     "Feature Engineering"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Customer Churn Predictor",
+    "skills": [
+     "Python",
+     "Pandas/NumPy",
+     "Machine Learning",
+     "Feature Engineering",
+     "Statistics"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Spark ETL Pipeline",
+    "skills": [
+     "Big Data (Spark)",
+     "SQL",
+     "Python",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 4,
+  "leetcode_solved": 236,
+  "github_repos": 13,
+  "communication": 5.8,
+  "resume_text": "Riya Joshi\n\nEducation\n- B.Tech, CGPA 9.86\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, REST APIs, Testing\n\nProjects\n- Implemented Time Series Forecasting using Statistics, Machine Learning, Python, improving accuracy by 24%\n- Developed Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving accuracy by 8%\n- Engineered Customer Churn Predictor using Python, Pandas/NumPy, Machine Learning, improving accuracy by 8%\n- Engineered Spark ETL Pipeline using Big Data (Spark), SQL, Python, improving accuracy by 15%\n\nExperience\n- Automated reporting for 6 teams, saving 16 hours per week\n\nCertifications\n- Tableau Desktop Specialist\n- Meta Front-End Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S050",
+  "name": "Sneha Mehta",
+  "target_career": "Data Scientist",
+  "semester": 5,
+  "cgpa": 7.5,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 3,
+   "Machine Learning": 3,
+   "Deep Learning": 2,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 1,
+   "Git": 3,
+   "Cloud": 1,
+   "Docker": 0,
+   "MLOps": 0,
+   "System Design": 1,
+   "Web Development": 0,
+   "REST APIs": 0,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 2,
+   "OOP": 0,
+   "Databases": 2,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "A/B Testing Analysis",
+    "skills": [
+     "Statistics",
+     "Python",
+     "Pandas/NumPy",
+     "Data Storytelling"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "AWS Cloud Practitioner",
+   "Microsoft Power BI (PL-300)"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 62,
+  "github_repos": 8,
+  "communication": 5.5,
+  "resume_text": "Sneha Mehta\n\nEducation\n- B.Tech, CGPA 7.5\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Data Visualization, Pandas/NumPy, Git, Feature Engineering, Data Storytelling, Databases, Testing\n\nProjects\n- Implemented A/B Testing Analysis using Statistics, Python, Pandas/NumPy, improving accuracy by 24%\n\nCertifications\n- AWS Cloud Practitioner\n- Microsoft Power BI (PL-300)\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S051",
+  "name": "Rohan Bose",
+  "target_career": "Software Developer",
+  "semester": 3,
+  "cgpa": 8.16,
+  "skills": {
+   "Python": 3,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 2,
+   "Deep Learning": 1,
+   "NLP": 0,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 3,
+   "Git": 2,
+   "Cloud": 1,
+   "Docker": 1,
+   "MLOps": 1,
+   "System Design": 3,
+   "Web Development": 2,
+   "REST APIs": 2,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 3,
+   "Databases": 1,
+   "Testing": 3
+  },
+  "projects": [
+   {
+    "title": "SQL Analytics on a Retail Database",
+    "skills": [
+     "SQL",
+     "Databases",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   },
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Azure Fundamentals",
+   "AWS Cloud Practitioner"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 156,
+  "github_repos": 6,
+  "communication": 5.8,
+  "resume_text": "Rohan Bose\n\nEducation\n- B.Tech, CGPA 8.16\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S052",
+  "name": "Meera Mehta",
+  "target_career": "Software Developer",
+  "semester": 4,
+  "cgpa": 7.04,
+  "skills": {
+   "Python": 5,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 4,
+   "Deep Learning": 4,
+   "NLP": 2,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 4,
+   "Data Structures & Algorithms": 2,
+   "Git": 4,
+   "Cloud": 3,
+   "Docker": 2,
+   "MLOps": 3,
+   "System Design": 3,
+   "Web Development": 1,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 1,
+   "OOP": 2,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   }
+  ],
+  "certifications": [
+   "Oracle SQL Associate",
+   "TensorFlow Developer"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 40,
+  "github_repos": 5,
+  "communication": 3.0,
+  "resume_text": "Meera Mehta\n\nEducation\n- B.Tech, CGPA 7.04\n\nSkills\n- Cloud, OOP, Pandas/NumPy, SQL, Python, Machine Learning, Git\n",
+  "history": [],
+  "meta": {
+   "archetype": "mismatched",
+   "resume_quality": "poor",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S053",
+  "name": "Neil Mehta",
+  "target_career": "Software Developer",
+  "semester": 3,
+  "cgpa": 6.93,
+  "skills": {
+   "Python": 4,
+   "SQL": 2,
+   "Statistics": 0,
+   "Machine Learning": 5,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 0,
+   "Excel": 2,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 2,
+   "Git": 4,
+   "Cloud": 3,
+   "Docker": 3,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 2,
+   "Feature Engineering": 1,
+   "Data Storytelling": 2,
+   "OOP": 1,
+   "Databases": 1,
+   "Testing": 0
+  },
+  "projects": [
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Google Data Analytics"
+  ],
+  "internship_months": 2,
+  "leetcode_solved": 35,
+  "github_repos": 0,
+  "communication": 3.7,
+  "resume_text": "Neil Mehta\n\nEducation\n- B.Tech, CGPA 6.93\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Excel, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, System Design, REST APIs, Big Data (Spark), Data Storytelling\n\nProjects\n- Implemented Sentiment Analysis API using NLP, Machine Learning, REST APIs\n- Deployed End-to-End ML Pipeline with MLOps using MLOps, Docker, Git, improving results by 6%\n\nExperience\n- Developed internal tools and reports during internship\n\nCertifications\n- Google Data Analytics\n",
+  "history": [],
+  "meta": {
+   "archetype": "mismatched",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S054",
+  "name": "Dev Mehta",
+  "target_career": "Software Developer",
+  "semester": 5,
+  "cgpa": 9.04,
+  "skills": {
+   "Python": 3,
+   "SQL": 1,
+   "Statistics": 2,
+   "Machine Learning": 0,
+   "Deep Learning": 2,
+   "NLP": 1,
+   "Data Visualization": 0,
+   "Excel": 2,
+   "Power BI/Tableau": 1,
+   "Pandas/NumPy": 0,
+   "Data Structures & Algorithms": 3,
+   "Git": 4,
+   "Cloud": 1,
+   "Docker": 3,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 4,
+   "REST APIs": 4,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 2,
+   "Data Storytelling": 1,
+   "OOP": 3,
+   "Databases": 3,
+   "Testing": 3
+  },
+  "projects": [
+   {
+    "title": "Scalable URL Shortener",
+    "skills": [
+     "System Design",
+     "REST APIs",
+     "Databases",
+     "Data Structures & Algorithms",
+     "Docker"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Algorithm Visualizer",
+    "skills": [
+     "Data Structures & Algorithms",
+     "OOP",
+     "Web Development"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Sentiment Analysis API",
+    "skills": [
+     "NLP",
+     "Machine Learning",
+     "REST APIs",
+     "Python"
+    ],
+    "complexity": 2
+   },
+   {
+    "title": "Unit-Tested Library Management System",
+    "skills": [
+     "OOP",
+     "Testing",
+     "Databases",
+     "Git"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Microsoft Power BI (PL-300)",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 6,
+  "leetcode_solved": 264,
+  "github_repos": 9,
+  "communication": 7.6,
+  "resume_text": "Dev Mehta\n\nEducation\n- B.Tech, CGPA 9.04\n\nSkills\n- Python, Statistics, Deep Learning, Excel, Data Structures & Algorithms, Git, Docker, MLOps, System Design, Web Development, REST APIs, Feature Engineering, OOP, Databases, Testing\n\nProjects\n- Developed Scalable URL Shortener using System Design, REST APIs, Databases, improving accuracy by 27%\n- Deployed Algorithm Visualizer using Data Structures & Algorithms, OOP, Web Development, improving accuracy by 23%\n- Deployed Sentiment Analysis API using NLP, Machine Learning, REST APIs, improving accuracy by 28%\n- Built Unit-Tested Library Management System using OOP, Testing, Databases, improving accuracy by 11%\n\nExperience\n- Automated reporting for 8 teams, saving 19 hours per week\n\nCertifications\n- Microsoft Power BI (PL-300)\n- Meta Front-End Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "strong",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S055",
+  "name": "Riya Singh",
+  "target_career": "ML Engineer",
+  "semester": 3,
+  "cgpa": 7.39,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 1,
+   "Machine Learning": 3,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 1,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 3,
+   "Git": 2,
+   "Cloud": 2,
+   "Docker": 2,
+   "MLOps": 3,
+   "System Design": 1,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 2,
+   "Data Storytelling": 0,
+   "OOP": 0,
+   "Databases": 0,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "Sales Dashboard in Power BI",
+    "skills": [
+     "Power BI/Tableau",
+     "SQL",
+     "Data Visualization",
+     "Excel",
+     "Data Storytelling"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 111,
+  "github_repos": 0,
+  "communication": 5.2,
+  "resume_text": "Riya Singh\n\nEducation\n- B.Tech, CGPA 7.39\n\nSkills\n- Python, SQL, Machine Learning, Deep Learning, NLP, Data Visualization, Pandas/NumPy, Data Structures & Algorithms, Git, Cloud, Docker, MLOps, REST APIs, Feature Engineering, Testing\n\nProjects\n- Built Sales Dashboard in Power BI using Power BI/Tableau, SQL, Data Visualization, improving accuracy by 26%\n\nCertifications\n- Tableau Desktop Specialist\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S056",
+  "name": "Kabir Nair",
+  "target_career": "Data Analyst",
+  "semester": 3,
+  "cgpa": 5.64,
+  "skills": {
+   "Python": 2,
+   "SQL": 2,
+   "Statistics": 1,
+   "Machine Learning": 1,
+   "Deep Learning": 2,
+   "NLP": 0,
+   "Data Visualization": 1,
+   "Excel": 1,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 0,
+   "Git": 1,
+   "Cloud": 0,
+   "Docker": 2,
+   "MLOps": 0,
+   "System Design": 0,
+   "Web Development": 1,
+   "REST APIs": 2,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 0,
+   "Data Storytelling": 2,
+   "OOP": 1,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [],
+  "certifications": [],
+  "internship_months": 0,
+  "leetcode_solved": 31,
+  "github_repos": 3,
+  "communication": 4.1,
+  "resume_text": "Kabir Nair\n\nEducation\n- B.Tech, CGPA 5.64\n\nSkills\n- Power BI/Tableau, SQL, Deep Learning, Pandas/NumPy\n",
+  "history": [],
+  "meta": {
+   "archetype": "weak",
+   "resume_quality": "poor",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S057",
+  "name": "Neil Mehta",
+  "target_career": "Data Analyst",
+  "semester": 6,
+  "cgpa": 6.76,
+  "skills": {
+   "Python": 3,
+   "SQL": 3,
+   "Statistics": 2,
+   "Machine Learning": 0,
+   "Deep Learning": 2,
+   "NLP": 2,
+   "Data Visualization": 3,
+   "Excel": 3,
+   "Power BI/Tableau": 3,
+   "Pandas/NumPy": 2,
+   "Data Structures & Algorithms": 0,
+   "Git": 1,
+   "Cloud": 0,
+   "Docker": 0,
+   "MLOps": 1,
+   "System Design": 1,
+   "Web Development": 1,
+   "REST APIs": 0,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 3,
+   "OOP": 1,
+   "Databases": 2,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "TensorFlow Developer",
+   "Microsoft Power BI (PL-300)"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 70,
+  "github_repos": 3,
+  "communication": 3.9,
+  "resume_text": "Neil Mehta\n\nEducation\n- B.Tech, CGPA 6.76\n\nSkills\n- Python, SQL, Statistics, Deep Learning, NLP, Data Visualization, Excel, Power BI/Tableau, Pandas/NumPy, Data Storytelling, Databases\n\nProjects\n- Deployed Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics, improving accuracy by 29%\n\nCertifications\n- TensorFlow Developer\n- Microsoft Power BI (PL-300)\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 1
+  }
+ },
+ {
+  "student_id": "S058",
+  "name": "Ananya Singh",
+  "target_career": "Software Developer",
+  "semester": 7,
+  "cgpa": 7.97,
+  "skills": {
+   "Python": 2,
+   "SQL": 3,
+   "Statistics": 2,
+   "Machine Learning": 2,
+   "Deep Learning": 0,
+   "NLP": 1,
+   "Data Visualization": 1,
+   "Excel": 0,
+   "Power BI/Tableau": 0,
+   "Pandas/NumPy": 1,
+   "Data Structures & Algorithms": 3,
+   "Git": 4,
+   "Cloud": 2,
+   "Docker": 1,
+   "MLOps": 0,
+   "System Design": 3,
+   "Web Development": 2,
+   "REST APIs": 3,
+   "Big Data (Spark)": 1,
+   "Feature Engineering": 1,
+   "Data Storytelling": 1,
+   "OOP": 3,
+   "Databases": 1,
+   "Testing": 3
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "Azure Fundamentals",
+   "Meta Front-End Developer"
+  ],
+  "internship_months": 3,
+  "leetcode_solved": 27,
+  "github_repos": 2,
+  "communication": 6.3,
+  "resume_text": "Ananya Singh\n\nEducation\n- B.Tech, CGPA 7.97\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Data Structures & Algorithms, Git, Cloud, System Design, Web Development, REST APIs, OOP, Testing\n\nProjects\n- Engineered RAG Question-Answering Chatbot using NLP, Python, REST APIs, improving accuracy by 11%\n\nExperience\n- Automated reporting for 10 teams, saving 20 hours per week\n\nCertifications\n- Azure Fundamentals\n- Meta Front-End Developer\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "good",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S059",
+  "name": "Sneha Rao",
+  "target_career": "ML Engineer",
+  "semester": 3,
+  "cgpa": 6.83,
+  "skills": {
+   "Python": 4,
+   "SQL": 2,
+   "Statistics": 2,
+   "Machine Learning": 4,
+   "Deep Learning": 3,
+   "NLP": 2,
+   "Data Visualization": 2,
+   "Excel": 0,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 3,
+   "Git": 3,
+   "Cloud": 1,
+   "Docker": 3,
+   "MLOps": 1,
+   "System Design": 2,
+   "Web Development": 2,
+   "REST APIs": 1,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 1,
+   "Data Storytelling": 0,
+   "OOP": 0,
+   "Databases": 1,
+   "Testing": 2
+  },
+  "projects": [
+   {
+    "title": "End-to-End ML Pipeline with MLOps",
+    "skills": [
+     "MLOps",
+     "Docker",
+     "Git",
+     "Machine Learning",
+     "Cloud"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   }
+  ],
+  "certifications": [
+   "TensorFlow Developer",
+   "Azure Fundamentals"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 113,
+  "github_repos": 7,
+  "communication": 5.0,
+  "resume_text": "Sneha Rao\n\nEducation\n- B.Tech, CGPA 6.83\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Data Visualization, Power BI/Tableau, Pandas/NumPy, Data Structures & Algorithms, Git, Docker, System Design, Web Development, Testing\n\nProjects\n- Engineered End-to-End ML Pipeline with MLOps using MLOps, Docker, Git\n- Helped in RAG Question-Answering Chatbot using NLP, Python, REST APIs\n\nCertifications\n- TensorFlow Developer\n- Azure Fundamentals\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 0
+  }
+ },
+ {
+  "student_id": "S060",
+  "name": "Kabir Patel",
+  "target_career": "Data Scientist",
+  "semester": 6,
+  "cgpa": 7.35,
+  "skills": {
+   "Python": 2,
+   "SQL": 3,
+   "Statistics": 3,
+   "Machine Learning": 2,
+   "Deep Learning": 0,
+   "NLP": 0,
+   "Data Visualization": 1,
+   "Excel": 2,
+   "Power BI/Tableau": 2,
+   "Pandas/NumPy": 3,
+   "Data Structures & Algorithms": 1,
+   "Git": 2,
+   "Cloud": 1,
+   "Docker": 0,
+   "MLOps": 2,
+   "System Design": 2,
+   "Web Development": 0,
+   "REST APIs": 2,
+   "Big Data (Spark)": 0,
+   "Feature Engineering": 2,
+   "Data Storytelling": 2,
+   "OOP": 1,
+   "Databases": 1,
+   "Testing": 1
+  },
+  "projects": [
+   {
+    "title": "RAG Question-Answering Chatbot",
+    "skills": [
+     "NLP",
+     "Python",
+     "REST APIs",
+     "Deep Learning"
+    ],
+    "complexity": 3
+   },
+   {
+    "title": "Exploratory Data Analysis Report",
+    "skills": [
+     "Pandas/NumPy",
+     "Data Visualization",
+     "Statistics",
+     "Python"
+    ],
+    "complexity": 1
+   }
+  ],
+  "certifications": [
+   "Tableau Desktop Specialist",
+   "Google Data Analytics"
+  ],
+  "internship_months": 0,
+  "leetcode_solved": 120,
+  "github_repos": 0,
+  "communication": 7.3,
+  "resume_text": "Kabir Patel\n\nEducation\n- B.Tech, CGPA 7.35\n\nSkills\n- Python, SQL, Statistics, Machine Learning, Excel, Power BI/Tableau, Pandas/NumPy, Git, MLOps, System Design, REST APIs, Feature Engineering, Data Storytelling\n\nProjects\n- Developed RAG Question-Answering Chatbot using NLP, Python, REST APIs\n- Worked on Exploratory Data Analysis Report using Pandas/NumPy, Data Visualization, Statistics\n\nCertifications\n- Tableau Desktop Specialist\n- Google Data Analytics\n",
+  "history": [],
+  "meta": {
+   "archetype": "average",
+   "resume_quality": "ok",
+   "placed": 1
+  }
+ }
+]

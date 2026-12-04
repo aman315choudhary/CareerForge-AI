@@ -1,0 +1,11 @@
+{
+ "n": 200,
+ "own_jd_mean": 50.3,
+ "own_jd_sd": 19.5,
+ "other_jd_mean": 40.6,
+ "pairwise_auc": 0.782,
+ "own_beats_mean_other": 164,
+ "monotonic_ok": 76,
+ "monotonic_n": 76,
+ "mean_gain_add_skill": 4.1
+}

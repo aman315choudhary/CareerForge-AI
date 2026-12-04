@@ -1,0 +1,150 @@
+{
+  "n_students": 200,
+  "placement_rate": 0.48,
+  "archetype_counts": {
+    "strong": 49,
+    "average": 77,
+    "weak": 42,
+    "mismatched": 32
+  },
+  "readiness_comparison": {
+    "Weighted readiness score": {
+      "auc": [
+        0.833,
+        0.058
+      ],
+      "acc": [
+        0.745,
+        0.052
+      ],
+      "f1": [
+        0.684,
+        0.077
+      ]
+    },
+    "Logistic Regression": {
+      "auc": [
+        0.823,
+        0.046
+      ],
+      "acc": [
+        0.752,
+        0.054
+      ],
+      "f1": [
+        0.719,
+        0.064
+      ]
+    },
+    "Random Forest": {
+      "auc": [
+        0.819,
+        0.05
+      ],
+      "acc": [
+        0.744,
+        0.05
+      ],
+      "f1": [
+        0.707,
+        0.06
+      ]
+    }
+  },
+  "threshold_sweep": {
+    "40": {
+      "acc": 0.695,
+      "f1": 0.745
+    },
+    "50": {
+      "acc": 0.75,
+      "f1": 0.75
+    },
+    "55": {
+      "acc": 0.725,
+      "f1": 0.693
+    },
+    "60": {
+      "acc": 0.745,
+      "f1": 0.687
+    },
+    "65": {
+      "acc": 0.74,
+      "f1": 0.649
+    },
+    "70": {
+      "acc": 0.735,
+      "f1": 0.634
+    }
+  },
+  "placement_rate_by_band": {
+    "Early Stage": {
+      "n": 57,
+      "placed": 0.123
+    },
+    "Developing": {
+      "n": 76,
+      "placed": 0.434
+    },
+    "Nearly Ready": {
+      "n": 21,
+      "placed": 0.571
+    },
+    "Placement Ready": {
+      "n": 46,
+      "placed": 0.957
+    }
+  },
+  "wdm_sensitivity": {
+    "top3_overlap_mean": 0.89,
+    "kendall_tau_mean": 0.856,
+    "perturbations": 1740
+  },
+  "resume": {
+    "mean_by_quality": {
+      "poor": 32.9,
+      "ok": 63.0,
+      "good": 79.2
+    },
+    "spearman_with_quality": 0.899
+  },
+  "failure_modes": {
+    "spearman_flags_vs_placed": -0.6,
+    "placement_rate_by_flags": {
+      "0-1": {
+        "n": 84,
+        "placed": 0.798
+      },
+      "2-3": {
+        "n": 56,
+        "placed": 0.357
+      },
+      "4-5": {
+        "n": 27,
+        "placed": 0.222
+      },
+      "6-7": {
+        "n": 33,
+        "placed": 0.091
+      }
+    },
+    "trigger_rate": {
+      "F1": 0.315,
+      "F2": 0.455,
+      "F3": 0.485,
+      "F4": 0.37,
+      "F5": 0.445,
+      "F6": 0.115,
+      "F7": 0.335
+    }
+  },
+  "roadmap": {
+    "fully_scheduled_before_graduation": 0.87,
+    "mean_total_hours": 214.4,
+    "projected_readiness_gain_mean": 11.6
+  },
+  "project_advisor": {
+    "top3_gap_coverage_mean": 0.857,
+    "projected_gain_from_top_pick_mean": 6.8
+  }
+}

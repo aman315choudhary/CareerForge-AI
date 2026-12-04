@@ -1,0 +1,4 @@
+Data Analyst
+You will turn business questions into dashboards and reports for our operations team.
+Requirements: Bachelor's degree in any quantitative field. Strong SQL and Excel (pivot tables, lookups). Must have experience with Power BI or Tableau and Data Visualization. Working knowledge of Statistics and Python (Pandas). Strong Data Storytelling and communication skills.
+Preferred: exposure to Databases design, A/B testing and Google Analytics. 0-1 years of experience.

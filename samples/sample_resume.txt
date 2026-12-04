@@ -1,1 +1,24 @@
+KRISHNA SHARMA
+Gandhinagar, Gujarat | krishna@example.com | github.com/krishna/churn-predictor | LeetCode: 140 problems solved
 
+EDUCATION
+B.Tech in Information Technology, 2025 - 2029
+CGPA: 8.1/10, Semester 5
+
+TECHNICAL SKILLS
+Python, SQL, Pandas, NumPy, Scikit-learn, Matplotlib, Git, Excel
+
+PROJECTS
+Customer Churn Predictor | Python, Scikit-learn
+• Built a churn model on 7,000 telecom records and improved recall by 18%
+• Engineered 12 features using Pandas
+Sales Dashboard
+• Developed an interactive dashboard in Tableau with 6 KPIs
+
+INTERNSHIPS
+Data Analyst Intern, ABC Analytics (Jun 2026 - Aug 2026)
+• Automated weekly reports using SQL and Excel, saving 5 hours per week
+
+CERTIFICATIONS
+Google Data Analytics Certificate
+Coursera Machine Learning Specialization

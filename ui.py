@@ -72,6 +72,37 @@ section[data-testid="stSidebar"] .block-container {{ padding-top: 1rem; }}
 [data-testid="stFileUploader"] section {{ border-radius: 14px; border: 2px dashed #B9C7DA; background: #fff; }}
 .stDataFrame {{ border-radius: 12px; overflow: hidden; }}
 [data-testid="stChatMessage"] {{ background: #fff; border: 1px solid {LINE}; border-radius: 14px; }}
+
+/* Improve text readability across Streamlit widgets */
+
+/* Widget labels */
+.stApp [data-testid="stWidgetLabel"] *,
+.stApp [data-testid="stRadio"] label,
+.stApp [data-testid="stCheckbox"] label {
+    color: #14284B !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] * {
+    color: #14284B !important;
+}
+
+/* Captions */
+.stApp [data-testid="stCaptionContainer"] * {
+    color: #5B6B86 !important;
+}
+
+/* Navigation tabs */
+.stTabs [data-baseweb="tab"] p {
+    color: #5B6B86 !important;
+}
+
+/* Selected navigation tab */
+.stTabs [aria-selected="true"] p {
+    color: #FFFFFF !important;
+}
 </style>
 """
 
